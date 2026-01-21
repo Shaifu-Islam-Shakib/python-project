@@ -1,0 +1,14 @@
+
+14-May-25 23:53:42:root:ERROR:invalid literal for int() with base 10: 'yu':16974:23
+15-May-25 00:56:11:root:ERROR:Exception Details:13967:46
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/python-project/log.py", line 42, in <module>
+    age = int(input("enter your age: "))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'hj'
+15-May-25 00:57:18:root:ERROR:Exception Details:14277:46
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/home/python-project/log.py", line 42, in <module>
+    age = int(input("enter your age: "))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'ui'
